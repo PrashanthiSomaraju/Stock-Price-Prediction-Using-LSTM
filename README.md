@@ -116,13 +116,12 @@ If you're using **Google Colab**, most libraries are pre-installed.
 
 ---
 
-##  Author
+## Author
 
-**Sidharth Kumar Reddy**  
+**Prashanthi Somaraju**  
 Hyderabad, India  
-sidkr725@gmail.com  
-[GitHub](https://github.com/SidIos25)
-
+your-email@gmail.com  
+[GitHub](https://github.com/PrashanthiSomaraju)
 ---
 
 ## License
